@@ -1,7 +1,7 @@
 """Site settings and content for lowprofilecharters.com.
 
 Edit this file (plus index.html and img/), then run:  python3 tools/build_pages.py
-House rules: never show prices (link to the rates page), never name a captain,
+House rules: never show prices (link to the rates page); Capt. Joe Trainor is named (owner OK Dec 8);
 never claim Over Under owns LOW PROFILE ("booked through Over Under Charters"),
 no specific open dates.
 """
@@ -9,7 +9,7 @@ DOMAIN = "lowprofilecharters.com"
 SITE = "https://" + DOMAIN
 SITE_NAME = "Low Profile Charters"
 LOGO_HTML = 'LOW <span>PROFILE</span> CHARTERS'
-NAV = [("/#seasons", "Seasons"), ("/#boat", "The boat"), ("/#catch", "Catch"), ("/#faq", "FAQ"), ("/#book", "Book")]
+NAV = [("/#seasons", "Seasons"), ("/#boat", "The boat"), ("/#captain", "Captain"), ("/#catch", "Catch"), ("/#faq", "FAQ"), ("/#book", "Book")]
 SMS_BODY = "Hi%2C%20I%27m%20interested%20in%20a%20trip%20on%20LOW%20PROFILE.%20Dates%3A%20%20Group%20size%3A%20"
 OTHERS_HEADING = "More ways to fish LOW PROFILE"
 LOCATION_SUFFIX = "aboard LOW PROFILE"
