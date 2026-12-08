@@ -1,0 +1,13 @@
+# Old WordPress pages -> new pages
+/charter-fleet/   /#boat     301
+/charter-fleet    /#boat     301
+/fishing-trips/   /#seasons  301
+/fishing-trips    /#seasons  301
+/about-us/        /#boat     301
+/about-us         /#boat     301
+/contact/         /#book     301
+/contact          /#book     301
+/fishing-rates/   https://overundercharters.com/fishing-charters/daily-rates/  301
+/fishing-rates    https://overundercharters.com/fishing-charters/daily-rates/  301
+# Old theme demo blog posts
+/blog/*           /          301
