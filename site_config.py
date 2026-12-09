@@ -15,7 +15,7 @@ OTHERS_HEADING = "More ways to fish LOW PROFILE"
 LOCATION_SUFFIX = "aboard LOW PROFILE"
 DEFAULT_BOOK = "bahamas"              # NC & Bahamas calendar (NJ offshore opens June 1)
 BOATS_LINE = ("Every trip is a private charter for your group of up to 6 aboard LOW PROFILE, a 55' Gwaltney custom "
-              "Carolina sportfish, booked through Over Under Charters. All captains are USCG-licensed and the charters are commercially insured.")
+              "Carolina sportfish, booked through Over Under Charters. LOW PROFILE is commercially insured and fully licensed.")
 DEPOSIT = {"offshore": "$500", "inshore": "$150", "bahamas": "$500 per day"}
 
 RATES = "https://overundercharters.com/fishing-charters/daily-rates/"
