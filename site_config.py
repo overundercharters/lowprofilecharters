@@ -8,7 +8,7 @@ no specific open dates.
 DOMAIN = "lowprofilecharters.com"
 SITE = "https://" + DOMAIN
 SITE_NAME = "Low Profile Charters"
-LOGO_HTML = 'LOW <span>PROFILE</span> CHARTERS'
+LOGO_HTML = '<img src="/img/ou-mark.svg" alt="Over Under Charters" width="44" height="44">LOW <span>PROFILE</span> CHARTERS'
 NAV = [("/#seasons", "Seasons"), ("/#boat", "The boat"), ("/#captain", "Captain"), ("/#catch", "Catch"), ("/#faq", "FAQ"), ("/#book", "Book")]
 SMS_BODY = "Hi%2C%20I%27m%20interested%20in%20a%20trip%20on%20LOW%20PROFILE.%20Dates%3A%20%20Group%20size%3A%20"
 OTHERS_HEADING = "More ways to fish LOW PROFILE"
